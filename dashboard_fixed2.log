@@ -1,0 +1,588 @@
+Dash is running on http://0.0.0.0:8050/
+
+ * Serving Flask app 'dashboard'
+ * Debug mode: on
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+45.79.190.208 - - [18/Jan/2026 07:55:31] code 400, message Bad request syntax ('JRMI\x00\x02K')
+45.79.190.208 - - [18/Jan/2026 07:55:32] code 400, message Bad request version ('RTSP/1.0')
+45.79.190.208 - - [18/Jan/2026 07:55:37] code 400, message Bad request version ('\x00\x01\x97|\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00')
+45.79.190.208 - - [18/Jan/2026 07:55:42] code 400, message Bad HTTP/0.9 request type ('\x00')
+45.79.190.208 - - [18/Jan/2026 07:55:47] code 400, message Bad HTTP/0.9 request type ('\x00')
+45.79.190.208 - - [18/Jan/2026 07:55:47] code 400, message Bad request syntax ('HELP')
+45.79.190.208 - - [18/Jan/2026 07:55:48] code 400, message Bad request syntax ('\x16\x03\x00\x00S\x01\x00\x00O\x03\x00?G×÷º,îê²`~ó\x00ý\x82{¹Õ\x96Èw\x9bæÄÛ<=Ûoï\x10n\x00\x00(\x00\x16\x00\x13\x00')
+45.79.190.208 - - [18/Jan/2026 07:55:48] code 400, message Bad HTTP/0.9 request type ('\x03\x00\x00*%à\x00\x00\x00\x00\x00Cookie:')
+45.79.190.208 - - [18/Jan/2026 07:55:48] code 400, message Bad request version ('\x00/\x00')
+45.79.190.208 - - [18/Jan/2026 07:55:48] code 400, message Bad request syntax ('\x00\x00\x00qj\x81n0\x81k¡\x03\x02\x01\x05¢\x03\x02\x01')
+45.79.190.208 - - [18/Jan/2026 07:55:53] code 400, message Bad request version ('0.12\x00')
+45.79.190.208 - - [18/Jan/2026 07:55:58] code 400, message Bad HTTP/0.9 request type ('l\x00')
+45.79.190.208 - - [18/Jan/2026 07:55:59] code 400, message Bad request syntax ('\x01default')
+45.79.190.208 - - [18/Jan/2026 07:55:59] code 400, message Bad request syntax ('0\x84\x00\x00\x00-\x02\x01\x07c\x84\x00\x00\x00$\x04\x00')
+45.79.190.208 - - [18/Jan/2026 07:56:04] code 400, message Bad HTTP/0.9 request type ('0')
+45.79.190.208 - - [18/Jan/2026 07:56:04] code 400, message Bad request version ('SIP/2.0')
+45.79.190.208 - - [18/Jan/2026 07:56:09] code 400, message Bad request syntax ('TNMP\x04\x00\x00\x00TNME\x00\x00\x04\x00')
+45.79.190.208 - - [18/Jan/2026 07:56:14] code 400, message Bad HTTP/0.9 request type ('\x03\x00\x00')
+45.79.190.208 - - [18/Jan/2026 07:56:19] code 400, message Bad request syntax ('DmdT\x00\x00\x00\x17\x00\x00\x00\x01\x00\x00\x00\x00\x11\x11\x00ÿ\x01ÿ\x13')
+45.79.190.208 - - [18/Jan/2026 07:56:24] code 400, message Bad HTTP/0.9 request type (':\x00\x00\x00/\x00\x00\x00\x02\x00\x00@\x02\x0f\x00\x01\x00=\x05\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00/\x00\x00\x00\x00\x00\x00\x00\x00\x00@')
+45.79.190.208 - - [18/Jan/2026 07:56:29] code 400, message Bad request version ('\x00{\x000\x000\x000\x000\x00A\x00A\x000\x000\x00-\x000\x00A\x000\x000\x00-\x000\x000\x00a\x000\x00-\x00A\x00A\x000\x00A\x00-\x000\x000\x000\x000\x00A\x000\x00A\x00A\x000\x00A\x00A\x000\x00}\x00\x00\x00àmß_')
+45.79.190.208 - - [18/Jan/2026 07:56:35] code 400, message Bad HTTP/0.9 request type ('\x00Z\x00\x00\x01\x00\x00\x00\x016\x01,\x00\x00\x08\x00\x7fÿ\x7f\x08\x00\x00\x00\x01\x00')
+45.79.190.208 - - [18/Jan/2026 07:56:40] code 400, message Bad request version ('\x03\x00(\x00\x04ÿ\x08\x00\x01U\x00\x00\x00MSSQLServer\x00H\x0f\x00\x00')
+45.79.190.208 - - [18/Jan/2026 07:56:45] code 400, message Bad request syntax ('\x00\x03\x00\x01\x00\x00\x00\x00\x00\x00\x00\x02\x00\x00\x00\x00\x0f\x00')
+45.79.190.208 - - [18/Jan/2026 07:56:50] code 400, message Bad request syntax ('GIOP\x01\x00\x01\x00$\x00\x00\x00\x00\x00\x00\x00\x01\x00\x00\x00\x01\x00\x00\x00\x06\x00\x00\x00abcdef\x00\x00\x04\x00\x00\x00get\x00\x00\x00\x00\x00')
+45.79.190.208 - - [18/Jan/2026 07:56:55] code 400, message Bad HTTP/0.9 request type ('AMQP\x00\x00')
+45.79.190.208 - - [18/Jan/2026 07:56:55] code 400, message Bad request syntax ('CONNECT')
+45.79.190.208 - - [18/Jan/2026 07:57:00] code 400, message Bad HTTP/0.9 request type ('¤\x00\x00\x00\x00\x00\x00\x00')
+45.79.190.208 - - [18/Jan/2026 07:57:05] code 400, message Bad request syntax ('\x01\x00\x00\x00')
+45.79.190.208 - - [18/Jan/2026 07:57:08] code 400, message Bad request version ('\x00/\x00')
+45.79.190.208 - - [18/Jan/2026 07:57:32] code 400, message Bad request version ('\x16')
+45.79.190.208 - - [18/Jan/2026 07:57:38] code 400, message Bad HTTP/0.9 request type ('\x80\x00\x00(E\x1aßÔ\x00\x00\x00\x00\x00\x00\x00\x02\x00\x01\x86')
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+79.124.59.86 - - [18/Jan/2026 11:43:26] code 400, message Bad HTTP/0.9 request type ('\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie:')
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+✅ 加载了 30104 条Xray日志
+✅ 加载了 32326 条Xray日志
+✅ 加载了 17819 条Nginx日志
+✅ 加载了 31874 条Xray日志
+✅ 加载了 35651 条Nginx日志
+✅ 加载了 19278 条Xray日志
+✅ 加载了 47304 条Xray日志
+✅ 加载了 51640 条Xray日志
+✅ 加载了 53489 条Nginx日志
+✅ 加载了 38810 条Xray日志
+✅ 加载了 42375 条Xray日志
+✅ 加载了 71334 条Nginx日志
+✅ 加载了 33382 条Xray日志
+✅ 加载了 89183 条Nginx日志
+✅ 加载了 18545 条Xray日志
+✅ 加载了 34754 条Xray日志
+✅ 加载了 50965 条Xray日志
+✅ 加载了 107049 条Nginx日志
+✅ 加载了 26223 条Xray日志
+✅ 加载了 124928 条Nginx日志
+✅ 加载了 26224 条Xray日志
+✅ 加载了 42460 条Xray日志
+✅ 加载了 142820 条Nginx日志
+✅ 加载了 26238 条Xray日志
+✅ 加载了 54069 条Xray日志
+✅ 加载了 160727 条Nginx日志
+✅ 加载了 13691 条Xray日志
+✅ 加载了 39680 条Xray日志
+✅ 加载了 178651 条Nginx日志
+✅ 加载了 15628 条Xray日志
+✅ 加载了 31907 条Xray日志
+✅ 加载了 196588 条Nginx日志
+✅ 加载了 26281 条Xray日志
+✅ 加载了 57356 条Xray日志
+✅ 加载了 58867 条Xray日志
+✅ 加载了 214538 条Nginx日志
+✅ 加载了 37388 条Xray日志
+✅ 加载了 42616 条Xray日志
+✅ 加载了 232503 条Nginx日志
+✅ 加载了 36276 条Xray日志
+✅ 加载了 42643 条Xray日志
+✅ 加载了 250482 条Nginx日志
+✅ 加载了 41090 条Xray日志
+✅ 加载了 42667 条Xray日志
+✅ 加载了 268472 条Nginx日志
+✅ 加载了 36687 条Xray日志
+✅ 加载了 42695 条Xray日志
+✅ 加载了 286475 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286475 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286475 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286475 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286475 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286475 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286475 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286475 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286475 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286475 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286475 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286476 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286477 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286478 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286479 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286480 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286481 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286482 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286483 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286484 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286485 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 286792 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 287099 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 287406 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 287713 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 288020 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 288327 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 288634 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 288941 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 289248 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 289555 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 289862 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 290169 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 290476 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 290783 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 291090 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 291397 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 291704 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 292011 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 292318 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 292625 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 292947 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 293269 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 293591 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 293913 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 294235 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 294557 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 294879 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 295201 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 295524 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 295847 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 296170 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 296493 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 296816 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 297139 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 297462 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 297785 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 298108 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 298431 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 298755 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 299079 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 299403 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 299785 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+✅ 加载了 300167 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 300549 条Nginx日志
+✅ 加载了 10000 条Xray日志
+✅ 加载了 300931 条Nginx日志
+✅ 加载了 10000 条Xray日志

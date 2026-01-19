@@ -1,0 +1,32 @@
+Dash is running on http://0.0.0.0:8050/
+
+ * Serving Flask app 'dashboard'
+ * Debug mode: on
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+✅ 加载了 32028 条Xray日志
+✅ 加载了 32028 条Xray日志
+✅ 加载了 17664 条Nginx日志
+✅ 加载了 48057 条Xray日志
+✅ 加载了 64087 条Xray日志
+✅ 加载了 35345 条Nginx日志
+✅ 加载了 29268 条Xray日志
+✅ 加载了 32090 条Xray日志
+✅ 加载了 16922 条Xray日志
+✅ 加载了 32116 条Xray日志
+✅ 加载了 59430 条Xray日志
+✅ 加载了 64245 条Xray日志
+⚠️  查询IP 89.42.231.200 地理位置失败: HTTPConnectionPool(host='ip-api.com', port=80): Read timed out. (read timeout=2)
+⚠️  查询IP 121.41.165.39 地理位置失败: HTTPConnectionPool(host='ip-api.com', port=80): Read timed out. (read timeout=2)
+⚠️  查询IP 121.41.165.39 地理位置失败: HTTPConnectionPool(host='ip-api.com', port=80): Read timed out. (read timeout=2)
+⚠️  查询IP 45.156.129.135 地理位置失败: HTTPConnectionPool(host='ip-api.com', port=80): Read timed out. (read timeout=2)
+⚠️  查询IP 45.156.129.135 地理位置失败: HTTPConnectionPool(host='ip-api.com', port=80): Read timed out. (read timeout=2)
+⚠️  查询IP 5.183.209.196 地理位置失败: HTTPConnectionPool(host='ip-api.com', port=80): Read timed out. (read timeout=2)
+⚠️  查询IP 116.168.13.148 地理位置失败: HTTPConnectionPool(host='ip-api.com', port=80): Read timed out. (read timeout=2)
+⚠️  查询IP 116.168.13.148 地理位置失败: HTTPConnectionPool(host='ip-api.com', port=80): Read timed out. (read timeout=2)

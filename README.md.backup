@@ -1,0 +1,145 @@
+# Xray & Nginx 日志分析工具
+
+一个功能强大的Python项目，用于分析Xray和Nginx访问日志，提供命令行报告和Web仪表板。
+
+## 🚀 功能特性
+
+- **智能日志解析**: 自动解析Xray和Nginx日志格式
+- **流量统计**: 连接数、客户端IP、目标域名统计
+- **安全分析**: 异常IP检测、可疑目标识别
+- **时间分析**: 每小时流量分布、活跃时段识别
+- **Web仪表板**: 实时数据可视化，自动刷新
+- **路由分析**: 直连/代理策略使用统计
+
+## 📦 安装方法
+
+```bash
+# 进入项目目录
+cd /root/log-analyzer
+
+# 运行安装脚本
+chmod +x setup.sh
+./setup.sh
+```
+
+## 🔧 使用方法
+
+### 1. 命令行分析
+
+```bash
+# 基础分析
+./analyze.sh
+
+# 生成报告文件
+./analyze.sh --output report.txt
+
+# 指定自定义日志文件
+./analyze.sh --xray-log /path/to/xray.log --nginx-log /path/to/nginx.log
+```
+
+### 2. Web仪表板
+
+```bash
+# 启动Web仪表板
+./start_dashboard.sh
+
+# 访问 http://your-server:8050
+```
+
+## 📊 分析报告内容
+
+### 基础统计
+- 总连接数
+- 客户端IP数量
+- 目标域名数量
+- 时间跨度
+
+### 流量分析
+- 热门目标域名 (Top 10)
+- 路由策略分布
+- 协议使用统计
+- 客户端IP分布
+
+### 时间分析
+- 每小时流量分布
+- 最活跃时段识别
+- 流量趋势图
+
+### 安全分析
+- 异常IP检测
+- 可疑目标识别
+- 多客户端告警
+
+## 🌐 Web仪表板功能
+
+- **实时刷新**: 每30秒自动更新数据
+- **交互式图表**: 使用Plotly实现
+- **响应式设计**: 支持移动设备访问
+- **多维度展示**: 图表化展示各项统计
+
+## 📁 项目结构
+
+```
+log-analyzer/
+├── log_analyzer.py    # 核心分析模块
+├── dashboard.py       # Web仪表板
+├── requirements.txt   # Python依赖
+├── setup.sh          # 安装脚本
+├── analyze.sh        # 分析脚本
+├── start_dashboard.sh # 仪表板启动脚本
+├── venv/             # Python虚拟环境
+└── README.md         # 项目说明
+```
+
+## 🔍 日志格式支持
+
+### Xray日志格式
+```
+2026/01/17 18:28:21.582771 from 116.168.13.148:0 accepted tcp:signaler-pa.clients6.google.com:443 [direct]
+```
+
+### Nginx日志格式
+```
+116.168.13.148 - - [17/Jan/2026:18:28:08 +0800] "GET /ONy90 HTTP/1.1" 101 6680 "-" "Go-http-client/1.1" "-"
+```
+
+## 🛠️ 技术栈
+
+- **Python 3.x**: 核心分析引擎
+- **Pandas**: 数据处理和分析
+- **Plotly**: 数据可视化
+- **Dash**: Web仪表板框架
+- **Bootstrap**: UI组件库
+
+## 🔧 自定义配置
+
+可以通过修改以下参数来自定义分析:
+
+```python
+# log_analyzer.py 中的可配置项
+TIMEZONE = 'Asia/Shanghai'  # 时区设置
+TOP_DOMAINS_COUNT = 10      # 显示的顶级域名数量
+HOUR_INTERVAL = 5           # 流量趋势图的时间间隔(分钟)
+```
+
+## 🚨 注意事项
+
+1. 确保有足够的磁盘空间存储日志
+2. Web仪表板默认监听所有网络接口
+3. 建议定期清理旧日志文件
+4. 生产环境建议添加认证机制
+
+## 📈 性能优化
+
+- 使用虚拟环境隔离依赖
+- 大文件分批处理
+- 缓存分析结果
+- 异步数据加载
+
+## 🤝 贡献指南
+
+欢迎提交Issue和Pull Request来改进这个工具！
+
+## 📄 许可证
+
+MIT License

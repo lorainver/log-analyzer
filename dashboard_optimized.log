@@ -1,0 +1,24 @@
+Dash is running on http://0.0.0.0:8050/
+
+ * Serving Flask app 'dashboard'
+ * Debug mode: on
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+✅ 加载了 20448 条Xray日志
+✅ 加载了 32191 条Xray日志
+✅ 加载了 17754 条Nginx日志
+✅ 加载了 34532 条Xray日志
+✅ 加载了 42221 条Xray日志
+✅ 加载了 35517 条Nginx日志
+✅ 加载了 29455 条Xray日志
+✅ 加载了 53292 条Nginx日志
+✅ 加载了 22128 条Xray日志
+✅ 加载了 49219 条Xray日志
+✅ 加载了 71076 条Nginx日志
+✅ 加载了 14661 条Xray日志

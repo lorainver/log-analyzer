@@ -1,0 +1,82 @@
+Dash is running on http://0.0.0.0:8050/
+
+ * Serving Flask app 'dashboard'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8050
+ * Running on http://10.4.0.11:8050
+[33mPress CTRL+C to quit[0m
+49.51.183.178 - - [18/Jan/2026 00:13:22] "GET /_reload-hash HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:24] "GET / HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:24] "GET /_reload-hash HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:25] "GET /_dash-component-suites/dash/deps/react-dom@16.v2_14_2m1768646054.14.0.min.js HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:25] "GET /_dash-component-suites/dash/deps/react@16.v2_14_2m1768646054.14.0.min.js HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:25] "GET /_dash-component-suites/dash/deps/prop-types@15.v2_14_2m1768646054.8.1.min.js HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:27] "GET / HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:28] "GET /_dash-component-suites/dash/dash-renderer/build/dash_renderer.v2_14_2m1768646054.min.js HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:32] "GET / HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:32] "GET /_favicon.ico?v=2.14.2 HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:32] "GET /_dash-dependencies HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:32] "GET /_dash-layout HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:33] "GET /_favicon.ico?v=2.14.2 HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:33] "GET /_dash-layout HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:34] "GET /_dash-dependencies HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:35] "[36mGET /_dash-component-suites/dash/dcc/async-graph.js HTTP/1.1[0m" 304 -
+49.51.183.178 - - [18/Jan/2026 00:13:35] "[36mGET /_dash-component-suites/plotly/package_data/plotly.min.js HTTP/1.1[0m" 304 -
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+49.51.183.178 - - [18/Jan/2026 00:13:40] "POST /_dash-update-component HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:43] "GET /_dash-component-suites/dash/html/dash_html_components.min.js.map HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:43] "GET /_dash-component-suites/dash/dcc/dash_core_components-shared.js.map HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:43] "GET /_dash-component-suites/dash/dcc/async-graph.js.map HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:43] "GET /_dash-component-suites/dash/dash_table/bundle.js.map HTTP/1.1" 200 -
+49.51.183.178 - - [18/Jan/2026 00:13:43] "GET /_dash-component-suites/dash/dcc/dash_core_components.js.map HTTP/1.1" 200 -
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+49.51.183.178 - - [18/Jan/2026 00:14:06] "POST /_dash-update-component HTTP/1.1" 200 -
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+49.51.183.178 - - [18/Jan/2026 00:14:41] "POST /_dash-update-component HTTP/1.1" 200 -
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+49.51.183.178 - - [18/Jan/2026 00:15:07] "POST /_dash-update-component HTTP/1.1" 200 -
+[2026-01-18 00:15:25,566] ERROR in app: Exception on /_dash-update-component [POST]
+Traceback (most recent call last):
+  File "/root/log-analyzer/venv/lib/python3.12/site-packages/dash/dash.py", line 1255, in dispatch
+    cb = self.callback_map[output]
+         ~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: '..status-message.children..basic-stats.children..traffic-trend.figure..routing-pie.figure..client-ips.figure..hourly-traffic.figure.'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/log-analyzer/venv/lib/python3.12/site-packages/flask/app.py", line 1473, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/log-analyzer/venv/lib/python3.12/site-packages/flask/app.py", line 882, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/log-analyzer/venv/lib/python3.12/site-packages/flask/app.py", line 880, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/log-analyzer/venv/lib/python3.12/site-packages/flask/app.py", line 865, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/log-analyzer/venv/lib/python3.12/site-packages/dash/dash.py", line 1306, in dispatch
+    raise KeyError(msg) from missing_callback_function
+KeyError: "Callback function not found for output '..status-message.children..basic-stats.children..traffic-trend.figure..routing-pie.figure..client-ips.figure..hourly-traffic.figure.', perhaps you forgot to prepend the '@'?"
+49.51.183.178 - - [18/Jan/2026 00:15:25] "[35m[1mPOST /_dash-update-component HTTP/1.1[0m" 500 -
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+49.51.183.178 - - [18/Jan/2026 00:15:37] "POST /_dash-update-component HTTP/1.1" 200 -

@@ -1,0 +1,35 @@
+Dash is running on http://0.0.0.0:8050/
+
+ * Serving Flask app 'dashboard'
+ * Debug mode: on
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+/root/log-analyzer/venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py:105: FutureWarning:
+
+The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result
+
+✅ 加载了 22986 条Xray日志
+✅ 加载了 31894 条Xray日志
+✅ 加载了 17597 条Nginx日志
+✅ 加载了 50813 条Xray日志
+✅ 加载了 35206 条Nginx日志
+✅ 加载了 63812 条Xray日志
+✅ 加载了 86560 条Xray日志
+✅ 加载了 95754 条Xray日志
+✅ 加载了 52828 条Nginx日志
+✅ 加载了 111737 条Xray日志
+✅ 加载了 70462 条Nginx日志
+✅ 加载了 127723 条Xray日志
+✅ 加载了 152171 条Xray日志
+✅ 加载了 159719 条Xray日志
+✅ 加载了 88110 条Nginx日志
